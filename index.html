@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>User Feedback</h1>
+
+    <!-- Feedback Form -->
+    <form id="feedbackForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <!-- Section 1: Greeting -->
+    <section>
+        <h2>Personal Greeting</h2>
+        <input type="text" id="greetingName" placeholder="Enter your name">
+        <button id="greetBtn">Greet Me</button>
+        <p id="greetingOutput"></p>
+    </section>
+
+    <!-- Section 2: Toggle Info -->
+    <section>
+        <h2>About This Page</h2>
+        <button id="toggleInfoBtn">Show/Hide Info</button>
+        <div id="infoSection" style="display: none;">
+            <p>This is a simple feedback page with interactive elements created using JavaScript.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
